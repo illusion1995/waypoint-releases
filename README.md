@@ -24,8 +24,13 @@ You can ignore the other files; they're for updates.
 
 ## Updating
 
-Download the newest `Waypoint-win-Setup.exe` and run it. Your settings, profiles and favourite
-servers are kept (they live in `%APPDATA%\Waypoint`).
+From version 0.7.1, **Waypoint updates itself**. It checks shortly after it starts and every
+6 hours, and downloads a new version in the background. When one is ready, the bottom of the
+sidebar says so. Click **Restart to update**, or keep going: it installs next time you close
+Waypoint. You can check by hand, or turn this off, in Settings → Updates.
+
+On 0.7.0? Download the newest `Waypoint-win-Setup.exe` above and run it once. Your settings,
+profiles and favourite servers are kept (they live in `%APPDATA%\Waypoint`).
 
 ## Uninstalling
 
